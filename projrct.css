@@ -1,0 +1,27 @@
+IMG{
+    width: 200px;
+    height: 200px;
+    float: right;
+}
+body{
+    background-color: rgb(217, 248, 253);
+}
+h1{
+    color: rgb(229, 96, 40);
+}
+h3{
+    color: rgb(88, 151, 228);
+}
+b{
+    color: rgb(16, 13, 11);
+    align-items: center;
+    /* padding-left: 80px; */
+}
+td{
+    color: rgb(67, 64, 215);
+    padding: 10px;}
+li{
+    color: rgb(187, 36, 59);
+    padding: 5px;
+}
+HR{border: 1PX dotted black;}
